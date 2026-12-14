@@ -1,10 +1,10 @@
-// Κόντρα Ιστορία — offline cache, revision 11. Increase revision when deploying new content.
+// Κόντρα Ιστορία — offline cache, revision 15. Increase revision when deploying new content.
 const PREFIX='istoriaKontra-quiz-'+self.registration.scope+'-';
-const CACHE=PREFIX+'pwa-v11';
+const CACHE=PREFIX+'pwa-v15';
 const BASE=new URL('./',self.registration.scope);
 const url=p=>new URL(p,BASE).href;
 const INDEX=url('index.html');
-const FILES=['index.html','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png','icon-maskable.png'];
+const FILES=['index.html','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png','icon-maskable.png','commissioner-greek-wght-normal.woff2','commissioner-latin-wght-normal.woff2'];
 self.addEventListener('install',event=>event.waitUntil((async()=>{
   const cache=await caches.open(CACHE);
   await cache.addAll(FILES.map(p=>new Request(url(p),{cache:'reload'})));
