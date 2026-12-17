@@ -1,6 +1,6 @@
-// Κόντρα Ιστορία — offline cache, revision 19. Increase revision when deploying new content.
+// Κόντρα Ιστορία — offline cache, revision 20. Increase revision when deploying new content.
 const PREFIX='istoriaKontra-quiz-'+self.registration.scope+'-';
-const CACHE=PREFIX+'pwa-v19';
+const CACHE=PREFIX+'pwa-v20';
 const BASE=new URL('./',self.registration.scope);
 const url=p=>new URL(p,BASE).href;
 const INDEX=url('index.html');
